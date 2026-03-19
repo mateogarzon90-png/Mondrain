@@ -1,0 +1,117 @@
+*{margin: 0;
+padding: 0; 
+box-sizing: border-box
+}
+
+.canvas{
+    width: 600px;
+    height: 600px;
+    background-color: #F8F9FA;
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+
+}
+
+.rojo{
+    width: 400px;
+    height: 400px;
+    background-color: #E63946;
+    border-left: #000 solid 10px;
+    border-top: #000 solid 10px;
+    border-right: #000 solid 10px;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+
+
+}
+
+.amarillo{
+    width: 200px;
+    height: 200px;
+    background-color:#F1C40F;
+    border-top: #000 solid 10px;
+    border-bottom: #000 solid 10px;
+    border-right: #000 solid 10px;
+    position: absolute;
+    right: 0;
+    top: 0;
+
+
+
+}
+
+.negro{
+    width: 200px;
+    height: 200px;
+    background-color: #000000;
+    border-right: #000 solid 10px;
+    border-bottom: #000 solid 10px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+}
+
+.blanco{
+    width: 200px;
+    height: 100px;
+    background-color:#d8dadc;
+    border-right: #000 solid 10px;
+    border-bottom: #000 solid 10px;
+    border-top: #000 solid 10px;
+    position: absolute;
+    bottom: 0;
+    left: 200px;
+}
+
+.blanco1{
+    width: 200px;
+    height: 100px;
+    background-color:#d8dadc;
+    border-right: #000 solid 10px;
+    border-top: #000 solid 10px;
+    direction: right;
+    position: absolute;
+    bottom: 100px;
+    right: 200px;
+
+}
+
+.azul{
+    width: 200px;
+    height: 100px;
+    background-color:#1D4ED8;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    border-top: #000 solid 10px;
+    border-bottom: #000 solid 10px;
+    border-right: #000 solid 10px;
+}
+
+.blanco2{
+    width: 200px;
+    height: 100px;
+    background-color:#F8F9FA;
+    position: absolute;
+    border-top: #000 solid 10px;
+    border-right: #000 solid 10px;
+    bottom: 100px;
+    right: 0;
+}
+
+.blanco3{
+    width: 110px;
+    height: 200px;
+    background-color:#F8F9FA;
+    position: absolute;
+    bottom: 200px;
+    right: 0;
+    border-right: #000 solid 10px;
+    border-left: #000 solid 10px;
+
+}
+
